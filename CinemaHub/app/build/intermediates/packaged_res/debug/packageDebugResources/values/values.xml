@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="bordo">#2A2A38</color>
+    <color name="colorAccent">#F0C060</color>
+    <color name="colorPrimary">#F0C060</color>
+    <color name="colorPrimaryDark">#0A0A0E</color>
+    <color name="oro">#F0C060</color>
+    <color name="oro_scuro">#C8953A</color>
+    <color name="posto_libero">#2A4A2A</color>
+    <color name="posto_occupato">#3A1A1A</color>
+    <color name="posto_selezionato">#F0C060</color>
+    <color name="sfondo">#0A0A0E</color>
+    <color name="sfondo_card">#111118</color>
+    <color name="testo">#E8E8F0</color>
+    <color name="testo_secondario">#888899</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">CinemaHub</string>
+    <string name="cerca_hint">Cerca film o genere...</string>
+    <string name="conferma">Conferma Prenotazione</string>
+    <string name="info">Info Cinema</string>
+    <string name="nessun_preferito">Nessun film nei preferiti.\nTocca ☆ su un film per salvarlo qui.</string>
+    <string name="preferiti">Preferiti</string>
+    <string name="prenota">Prenota</string>
+    <string name="torna_home">Torna alla Home</string>
+    <style name="Theme.CinemaHub" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/oro</item>
+        <item name="colorPrimaryVariant">@color/oro_scuro</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSecondary">@color/oro</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:colorBackground">@color/sfondo</item>
+        <item name="android:statusBarColor">@color/sfondo_card</item>
+        <item name="android:navigationBarColor">@color/sfondo_card</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="Widget.CinemaHub.Chip" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="chipBackgroundColor">@color/sfondo_card</item>
+        <item name="chipStrokeColor">@color/bordo</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/testo</item>
+        <item name="checkedIconVisible">false</item>
+    </style>
+</resources>

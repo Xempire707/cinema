@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colori tema scuro -->
+    <color name="sfondo">#0A0A0E</color>
+    <color name="sfondo_card">#111118</color>
+    <color name="testo">#E8E8F0</color>
+    <color name="testo_secondario">#888899</color>
+    <color name="bordo">#2A2A38</color>
+
+    <!-- Oro per elementi in evidenza -->
+    <color name="oro">#F0C060</color>
+    <color name="oro_scuro">#C8953A</color>
+
+    <!-- Colori posti cinema -->
+    <color name="posto_libero">#2A4A2A</color>
+    <color name="posto_selezionato">#F0C060</color>
+    <color name="posto_occupato">#3A1A1A</color>
+
+    <!-- Colori sistema -->
+    <color name="colorPrimary">#F0C060</color>
+    <color name="colorPrimaryDark">#0A0A0E</color>
+    <color name="colorAccent">#F0C060</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.CinemaHub" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/oro</item>
+        <item name="colorPrimaryVariant">@color/oro_scuro</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSecondary">@color/oro</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="android:colorBackground">@color/sfondo</item>
+        <item name="android:statusBarColor">@color/sfondo_card</item>
+        <item name="android:navigationBarColor">@color/sfondo_card</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Stile per i Chip degli orari -->
+    <style name="Widget.CinemaHub.Chip" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="chipBackgroundColor">@color/sfondo_card</item>
+        <item name="chipStrokeColor">@color/bordo</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/testo</item>
+        <item name="checkedIconVisible">false</item>
+    </style>
+</resources>

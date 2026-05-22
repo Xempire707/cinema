@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sfondo">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+
+            <ImageView
+                android:id="@+id/btnBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/ic_arrow_back"
+                android:background="@drawable/bg_circle_dark"
+                android:padding="8dp"
+                android:contentDescription="Indietro" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Prenota"
+                    android:textColor="@color/testo"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvFilmOrario"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/testo_secondario"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- NOME -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="IL TUO NOME"
+            android:textColor="@color/testo_secondario"
+            android:textSize="11sp"
+            android:letterSpacing="0.1"
+            android:layout_marginBottom="6dp" />
+
+        <EditText
+            android:id="@+id/etNome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Es. Mario Rossi"
+            android:padding="12dp"
+            android:background="@drawable/bg_input"
+            android:textColor="@color/testo"
+            android:textColorHint="@color/testo_secondario"
+            android:inputType="textPersonName"
+            android:layout_marginBottom="20dp" />
+
+        <!-- NUMERO POSTI -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NUMERO DI POSTI"
+            android:textColor="@color/testo_secondario"
+            android:textSize="11sp"
+            android:letterSpacing="0.1"
+            android:layout_marginBottom="6dp" />
+
+        <Spinner
+            android:id="@+id/spinnerPosti"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:background="@drawable/bg_input"
+            android:layout_marginBottom="20dp" />
+
+        <!-- MAPPA POSTI -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SELEZIONA I POSTI"
+            android:textColor="@color/testo_secondario"
+            android:textSize="11sp"
+            android:letterSpacing="0.1"
+            android:layout_marginBottom="6dp" />
+
+        <!-- Legenda -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <View
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:background="@color/posto_libero"
+                android:layout_marginEnd="4dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Libero" android:textColor="@color/testo_secondario" android:textSize="11sp"
+                android:layout_marginEnd="12dp"/>
+
+            <View
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:background="@color/posto_selezionato"
+                android:layout_marginEnd="4dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Selezionato" android:textColor="@color/testo_secondario" android:textSize="11sp"
+                android:layout_marginEnd="12dp"/>
+
+            <View
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:background="@color/posto_occupato"
+                android:layout_marginEnd="4dp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Occupato" android:textColor="@color/testo_secondario" android:textSize="11sp"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="── SCHERMO ──"
+            android:textColor="@color/testo_secondario"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginBottom="10dp" />
+
+        <GridLayout
+            android:id="@+id/gridPosti"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="8"
+            android:rowCount="4"
+            android:layout_marginBottom="24dp" />
+
+        <!-- BOTTONE CONFERMA -->
+        <Button
+            android:id="@+id/btnConferma"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Conferma Prenotazione"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:backgroundTint="@color/oro"
+            android:textColor="#000000" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/sfondo">
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp"
+        android:background="@color/sfondo_card">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_arrow_back"
+            android:background="@drawable/bg_circle_dark"
+            android:padding="8dp"
+            android:contentDescription="Indietro" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="12dp"
+            android:text="⭐ Preferiti"
+            android:textColor="@color/testo"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- MESSAGGIO SE VUOTO -->
+    <TextView
+        android:id="@+id/tvVuoto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nessun film nei preferiti.\nTocca ☆ su un film per salvarlo qui."
+        android:textColor="@color/testo_secondario"
+        android:textSize="15sp"
+        android:gravity="center"
+        android:padding="60dp"
+        android:visibility="gone" />
+
+    <!-- LISTA PREFERITI -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewPreferiti"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="8dp"
+        android:clipToPadding="false" />
+
+</LinearLayout>

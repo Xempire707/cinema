@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CinemaHub</string>
+    <string name="cerca_hint">Cerca film o genere...</string>
+    <string name="prenota">Prenota</string>
+    <string name="conferma">Conferma Prenotazione</string>
+    <string name="torna_home">Torna alla Home</string>
+    <string name="preferiti">Preferiti</string>
+    <string name="info">Info Cinema</string>
+    <string name="nessun_preferito">Nessun film nei preferiti.\nTocca ☆ su un film per salvarlo qui.</string>
+</resources>

@@ -1,0 +1,118 @@
+[
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\layout_activity_dettaglio_film.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\layout\\activity_dettaglio_film.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_poster_past_lives.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\poster_past_lives.xml"
+    },
+    {
+        "merged": "com.example.cinemahub.app-debug-35:/xml_network_security_config.xml.flat",
+        "source": "com.example.cinemahub.app-main-37:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\layout_activity_conferma.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\layout\\activity_conferma.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_poster_placeholder.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\poster_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_poster_oppenheimer.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\poster_oppenheimer.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\layout_activity_preferiti.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\layout\\activity_preferiti.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\bg_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\layout_activity_info.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\layout\\activity_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_ic_info.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\ic_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_poster_poor_things.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\poster_poor_things.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_poster_zone.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\poster_zone.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_bg_circle_dark.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\bg_circle_dark.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\layout_activity_prenotazione.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\layout\\activity_prenotazione.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_poster_killers.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\poster_killers.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_bg_chip.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\bg_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_poster_dune.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\poster_dune.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_ic_star_outline.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\ic_star_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\layout_item_film.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\layout\\item_film.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_ic_arrow_back.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\ic_arrow_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_ic_star_filled.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\ic_star_filled.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-debug-35:\\drawable_gradient_poster.xml.flat",
+        "source": "C:\\Users\\utente\\.gradle\\daemon\\8.13\\com.example.cinemahub.app-main-37:\\drawable\\gradient_poster.xml"
+    }
+]
